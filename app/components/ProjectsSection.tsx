@@ -23,9 +23,12 @@ import { cn } from "@/lib/utils";
 import { useLanguage } from "@/context/LanguageContext";
 import type { ProjectId } from "@/translations";
 import BackToTop from "./BackToTop";
+import FeaturedProject from "./FeaturedProject";
 
+// VicLift is the flagship and gets its own spotlight card (FeaturedProject),
+// so the grid lists the rest.
 type ProjectMeta = {
-  id: ProjectId;
+  id: Exclude<ProjectId, "viclift">;
   icon: LucideIcon;
   stack: string[];
   /**
@@ -59,14 +62,6 @@ const PROJECTS: ProjectMeta[] = [
     href: "/projects/ai-terminal",
     accent: { rgb: "168,85,247", text: "text-purple-300", from: "from-purple-500/25" },
   },
-  // VicLift temporarily hidden; restore this entry to show it again.
-  // {
-  //   id: "viclift",
-  //   icon: Dumbbell, // re-add to the lucide-react import
-  //   stack: ["Next.js", "React Native / Expo", "Supabase"],
-  //   href: "/projects/viclift",
-  //   accent: { rgb: "163,230,53", text: "text-lime-300", from: "from-lime-500/25" },
-  // },
   {
     id: "terminal",
     icon: SquareTerminal,
@@ -255,16 +250,12 @@ function ProjectCard({
         <div className="relative flex flex-1 flex-col px-1 pb-1 pt-6 sm:px-2">
           <div className="flex flex-wrap items-center gap-2">
             <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-slate-500">
-              {String(index + 1).padStart(2, "0")}
+              {/* 01 is the featured VicLift card above the grid. */}
+              {String(index + 2).padStart(2, "0")}
             </span>
             <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-cyan-300/70">
               {copy.category}
             </span>
-            {index === 0 && (
-              <span className="ml-auto rounded-full border border-purple-400/30 bg-purple-400/10 px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-purple-200">
-                {p.featured}
-              </span>
-            )}
           </div>
 
           <h3 className="mt-3 text-xl font-semibold tracking-tight text-slate-100 sm:text-2xl">
@@ -380,6 +371,8 @@ export default function ProjectsSection() {
             {p.intro}
           </motion.p>
         </motion.header>
+
+        <FeaturedProject reduced={reduced} />
 
         <motion.div
           variants={cardsStagger}

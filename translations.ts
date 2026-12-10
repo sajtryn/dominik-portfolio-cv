@@ -143,7 +143,7 @@ const en = {
     titleEnd: ".",
     intro:
       "Beyond standard web development. A collection of interactive demos highlighting my versatility across network telemetry, backend logic, and AI modeling.",
-    featured: "Featured",
+    featured: "Flagship project",
     launch: "Launch App",
     comingSoon: "Live demo coming soon",
     items: {
@@ -167,10 +167,27 @@ const en = {
           "Web-based interface for a custom Python AI assistant, featuring real-time speech processing and autonomous function calling.",
       },
       viclift: {
-        category: "B2B SaaS · Beta / In Testing",
+        category: "B2B SaaS · Web + iOS + Android",
         title: "VicLift",
+        status: "Live · Production",
+        tagline:
+          "A complete, production-ready cross-platform B2B SaaS ecosystem for personal trainers and their athletes: the web platform at viclift.app plus native iOS and Android apps.",
         description:
-          "Commercial B2B SaaS platform for personal trainers and athletes, on web and mobile (Next.js, React Native / Expo, Supabase). Live workout timers, readiness, fatigue and sleep telemetry, body metrics, workout packages and real-time coach notifications.",
+          "Coaches build structured workout plans and weekly training packages; athletes train with live workout timers and log readiness, fatigue and sleep, body measurements and progress. Extended analytics tie it all together, while the web platform runs automated SaaS subscription billing with Stripe and automated invoicing.",
+        highlights: [
+          { title: "Cross-platform", text: "Web platform plus native iOS & Android apps." },
+          { title: "Training engine", text: "Structured plans, weekly packages and live workout timers." },
+          { title: "Real-time telemetry & analytics", text: "Readiness, fatigue, sleep, body measurements and progress." },
+          { title: "SaaS billing & PL/EN/DE", text: "Stripe subscriptions with automated invoicing, in three languages." },
+        ],
+        links: {
+          web: "Open Web App",
+          storeCaptionApple: "Download on the",
+          storeCaptionGoogle: "Get it on",
+          instagram: "Instagram",
+          instagramCaption: "Showcase",
+          newTab: "opens in a new tab",
+        },
       },
       terminal: {
         category: "CLI · Interactive resume",
@@ -382,7 +399,7 @@ const pl: Dictionary = {
     titleEnd: ".",
     intro:
       "Więcej niż standardowe strony www. Kolekcja interaktywnych demonstracji podkreślających moją wszechstronność w telemetrii sieciowej, logice backendowej i modelowaniu AI.",
-    featured: "Wyróżnione",
+    featured: "Projekt flagowy",
     launch: "Uruchom aplikację",
     comingSoon: "Demo na żywo już wkrótce",
     items: {
@@ -406,10 +423,27 @@ const pl: Dictionary = {
           "Webowy interfejs dla autorskiego asystenta AI w Pythonie, z przetwarzaniem mowy w czasie rzeczywistym i autonomicznym wywoływaniem funkcji.",
       },
       viclift: {
-        category: "SaaS B2B · Beta / w testach",
+        category: "SaaS B2B · Web + iOS + Android",
         title: "VicLift",
+        status: "Live · Produkcja",
+        tagline:
+          "Kompletny, produkcyjny i wieloplatformowy ekosystem SaaS B2B dla trenerów personalnych i ich podopiecznych: platforma webowa viclift.app oraz natywne aplikacje na iOS i Androida.",
         description:
-          "Komercyjna platforma SaaS B2B dla trenerów personalnych i ich podopiecznych, na web i mobile (Next.js, React Native / Expo, Supabase). Timery treningowe na żywo, telemetria gotowości, zmęczenia i snu, pomiary ciała, pakiety treningowe oraz powiadomienia dla trenera w czasie rzeczywistym.",
+          "Trenerzy tworzą ustrukturyzowane plany treningowe i tygodniowe pakiety treningowe, a podopieczni trenują z timerami na żywo i raportują gotowość, zmęczenie i sen, pomiary ciała oraz postępy. Całość spina rozbudowana analityka, a platforma webowa obsługuje automatyczne rozliczanie subskrypcji SaaS przez Stripe wraz z automatycznym fakturowaniem.",
+        highlights: [
+          { title: "Wieloplatformowość", text: "Platforma webowa oraz natywne aplikacje na iOS i Androida." },
+          { title: "Silnik treningowy", text: "Plany treningowe, tygodniowe pakiety i timery treningowe na żywo." },
+          { title: "Telemetria i analityka na żywo", text: "Gotowość, zmęczenie, sen, pomiary ciała i postępy." },
+          { title: "Płatności SaaS i PL/EN/DE", text: "Subskrypcje Stripe z automatycznym fakturowaniem, w trzech językach." },
+        ],
+        links: {
+          web: "Otwórz aplikację web",
+          storeCaptionApple: "Pobierz z",
+          storeCaptionGoogle: "Pobierz z",
+          instagram: "Instagram",
+          instagramCaption: "Prezentacja",
+          newTab: "otwiera się w nowej karcie",
+        },
       },
       terminal: {
         category: "CLI · Interaktywne CV",
@@ -615,7 +649,7 @@ const de: Dictionary = {
     titleEnd: ".",
     intro:
       "Mehr als Standard-Webentwicklung. Eine Sammlung interaktiver Demos, die meine Vielseitigkeit in den Bereichen Netzwerktelemetrie, Backend-Logik und KI-Modellierung unterstreichen.",
-    featured: "Highlight",
+    featured: "Flaggschiff-Projekt",
     launch: "App starten",
     comingSoon: "Live-Demo folgt in Kürze",
     items: {
@@ -639,10 +673,27 @@ const de: Dictionary = {
           "Weboberfläche für einen individuellen Python-KI-Assistenten mit Sprachverarbeitung in Echtzeit und autonomem Function Calling.",
       },
       viclift: {
-        category: "B2B-SaaS · Beta / im Test",
+        category: "B2B-SaaS · Web + iOS + Android",
         title: "VicLift",
+        status: "Live · Produktion",
+        tagline:
+          "Ein vollständiges, produktionsreifes plattformübergreifendes B2B-SaaS-Ökosystem für Personal Trainer und ihre Athleten: die Webplattform viclift.app plus native iOS- und Android-Apps.",
         description:
-          "Kommerzielle B2B-SaaS-Plattform für Personal Trainer und Athleten, für Web und Mobile (Next.js, React Native / Expo, Supabase). Live-Workout-Timer, Telemetrie zu Bereitschaft, Ermüdung und Schlaf, Körpermesswerte, Trainingspakete und Echtzeit-Benachrichtigungen für Coaches.",
+          "Coaches erstellen strukturierte Trainingspläne und wöchentliche Trainingspakete; Athleten trainieren mit Live-Workout-Timern und erfassen Bereitschaft, Ermüdung und Schlaf, Körpermaße und Fortschritte. Erweiterte Analysen verbinden alles miteinander, während die Webplattform die automatisierte SaaS-Abrechnung mit Stripe samt automatischer Rechnungsstellung übernimmt.",
+        highlights: [
+          { title: "Plattformübergreifend", text: "Webplattform plus native iOS- und Android-Apps." },
+          { title: "Trainings-Engine", text: "Strukturierte Pläne, Wochenpakete und Live-Workout-Timer." },
+          { title: "Echtzeit-Telemetrie & Analysen", text: "Bereitschaft, Ermüdung, Schlaf, Körpermaße und Fortschritt." },
+          { title: "SaaS-Abrechnung & PL/EN/DE", text: "Stripe-Abos mit automatischer Rechnungsstellung, in drei Sprachen." },
+        ],
+        links: {
+          web: "Web-App öffnen",
+          storeCaptionApple: "Laden im",
+          storeCaptionGoogle: "Jetzt bei",
+          instagram: "Instagram",
+          instagramCaption: "Showcase",
+          newTab: "öffnet in einem neuen Tab",
+        },
       },
       terminal: {
         category: "CLI · Interaktiver Lebenslauf",

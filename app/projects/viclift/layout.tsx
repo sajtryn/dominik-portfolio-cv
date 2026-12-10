@@ -6,7 +6,7 @@ import type { ReactNode } from "react";
 export const metadata: Metadata = {
   title: "VicLift // Authorization · Dominik Rodziewicz",
   description:
-    "VicLift: B2B SaaS for personal trainers and athletes (beta). Interactive concept of the coach and athlete dashboards.",
+    "VicLift: B2B SaaS for personal trainers and athletes, live on the web (viclift.app), iOS and Android. Interactive concept of the coach and athlete dashboards.",
 };
 
 export default function VicLiftLayout({
